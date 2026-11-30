@@ -1,1 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Casa de Todas y Todos - Aviso Importante</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #e74c3c;
+            --bg-color: #f8f9fa;
+            --text-color: #333;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+        }
+        main {
+            flex: 1;
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            text-align: center;
+        }
+        .alert-box {
+            background-color: #fff3cd;
+            border-left: 5px solid var(--accent-color);
+            padding: 1.5rem;
+            margin: 2rem 0;
+            text-align: left;
+            border-radius: 4px;
+        }
+        .monthly-info {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-top: 2rem;
+            text-align: left;
+        }
+        .monthly-info h2 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 0.5rem;
+        }
+        .btn {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 0.8rem 1.5rem;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 1rem;
+            font-weight: bold;
+        }
+        .btn:hover {
+            background-color: #1a252f;
+        }
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background-color: var(--primary-color);
+            color: white;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
 
+    <header>
+        <h1>La Casa de Todas y Todos</h1>
+        <p>lacasdetodasytodos.org</p>
+    </header>
+
+    <main>
+        <div class="alert-box">
+            <h3>⚠️ Aviso de Mantenimiento por Seguridad</h3>
+            <p>Estimada comunidad, nuestro sitio web principal se encuentra temporalmente fuera de servicio debido a un incidente de seguridad en nuestro proveedor de hosting. Estamos trabajando activamente con expertos para restablecer los servicios con los más altos estándares de seguridad.</p>
+        </div>
+
+        <div class="monthly-info">
+            <h2>📢 Información Mensual (Diciembre 2026)</h2>
+            <p><em>[Aquí puedes escribir el comunicado, boletín o información urgente que necesitan publicar este mes. Ejemplo:]</em></p>
+            <ul>
+                <li>Les informamos que las actividades programadas para este mes se mantendrán de forma virtual.</li>
+                <li>Pueden descargar los informes y recursos a través de este enlace seguro: <a href="#">[Enlace a documento en Google Drive/Dropbox]</a></li>
+                <li>Para cualquier urgencia, contáctanos a: <strong>contacto@lacasdetodasytodos.org</strong></li>
+            </ul>
+            <a href="mailto:contacto@lacasdetodasytodos.org" class="btn">Contáctanos por Correo</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 La Casa de Todas y Todos. Sitio temporal de emergencia alojado en GitHub Pages.</p>
+    </footer>
+
+</body>
+</html>
