@@ -3,13 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>La Casa de Todas y Todos - Aviso Importante</title>
+    <title>La Casa de Todas y Todos - Boletín Diciembre 2026</title>
     <style>
         :root {
             --primary-color: #2c3e50;
-            --accent-color: #e74c3c;
+            --accent-color: #c0392b;
             --bg-color: #f8f9fa;
             --text-color: #333;
+            --card-bg: #ffffff;
         }
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -17,9 +18,7 @@
             color: var(--text-color);
             margin: 0;
             padding: 0;
-            display: flex;
-            flex-direction: column;
-            min-height: 100vh;
+            line-height: 1.6;
         }
         header {
             background-color: var(--primary-color);
@@ -27,57 +26,113 @@
             padding: 2rem 1rem;
             text-align: center;
         }
-        header h1 {
-            margin: 0;
-            font-size: 2rem;
-        }
+        header h1 { margin: 0; font-size: 2.2rem; }
+        header p { margin: 0.5rem 0 0; opacity: 0.9; }
+
         main {
-            flex: 1;
-            max-width: 800px;
-            margin: 2rem auto;
-            padding: 0 1rem;
-            text-align: center;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
         }
+
+        /* Alerta */
         .alert-box {
             background-color: #fff3cd;
-            border-left: 5px solid var(--accent-color);
+            border-left: 6px solid var(--accent-color);
             padding: 1.5rem;
-            margin: 2rem 0;
-            text-align: left;
+            margin-bottom: 3rem;
             border-radius: 4px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
         }
-        .monthly-info {
-            background-color: white;
-            padding: 2rem;
+        .alert-box h3 { color: var(--accent-color); margin-top: 0; }
+
+        /* Imágenes y Placeholders */
+        .banner-img, .article-img {
+            width: 100%;
+            height: auto;
             border-radius: 8px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-            margin-top: 2rem;
-            text-align: left;
+            margin: 2rem 0;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
         }
-        .monthly-info h2 {
+        .img-placeholder {
+            background-color: #e9ecef;
+            border: 2px dashed #adb5bd;
+            border-radius: 8px;
+            height: 250px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #495057;
+            font-weight: bold;
+            margin: 1.5rem 0;
+            text-align: center;
+            padding: 1rem;
+        }
+
+        /* Artículos */
+        article { margin-bottom: 4rem; }
+        article h2 {
             color: var(--primary-color);
-            border-bottom: 2px solid var(--accent-color);
+            font-size: 1.8rem;
+            border-bottom: 3px solid var(--accent-color);
             padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
         }
-        .btn {
-            display: inline-block;
-            background-color: var(--primary-color);
-            color: white;
-            padding: 0.8rem 1.5rem;
-            text-decoration: none;
-            border-radius: 5px;
+        article p { margin-bottom: 1.2rem; font-size: 1.05rem; }
+        
+        blockquote {
+            background: #f1f3f5;
+            border-left: 5px solid var(--primary-color);
+            margin: 2rem 0;
+            padding: 1.5rem;
+            font-style: italic;
+            font-size: 1.1rem;
+            color: #495057;
+            border-radius: 0 8px 8px 0;
+        }
+        blockquote footer {
+            text-align: right;
+            font-size: 0.9rem;
             margin-top: 1rem;
             font-weight: bold;
+            font-style: normal;
+            color: var(--primary-color);
         }
-        .btn:hover {
-            background-color: #1a252f;
+
+        /* Efemérides Grid */
+        .efemerides-header {
+            text-align: center;
+            margin-bottom: 3rem;
         }
+        .efemerides-header h2 {
+            color: var(--primary-color);
+            font-size: 2rem;
+        }
+        .efemerides-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .persona-card {
+            background: var(--card-bg);
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.08);
+            border-top: 4px solid var(--accent-color);
+        }
+        .persona-card h3 {
+            color: var(--primary-color);
+            margin-top: 0;
+        }
+        .persona-card p { font-size: 0.95rem; }
+
         footer {
             text-align: center;
-            padding: 1.5rem;
+            padding: 2rem;
             background-color: var(--primary-color);
             color: white;
             font-size: 0.9rem;
+            margin-top: 4rem;
         }
     </style>
 </head>
@@ -89,21 +144,167 @@
     </header>
 
     <main>
+        <!-- Aviso de Seguridad -->
         <div class="alert-box">
             <h3>⚠️ Aviso de Mantenimiento por Seguridad</h3>
             <p>Estimada comunidad, nuestro sitio web principal se encuentra temporalmente fuera de servicio debido a un incidente de seguridad en nuestro proveedor de hosting. Estamos trabajando activamente con expertos para restablecer los servicios con los más altos estándares de seguridad.</p>
         </div>
 
-        <div class="monthly-info">
-            <h2>📢 Información Mensual (Diciembre 2026)</h2>
-            <p><em>[Aquí puedes escribir el comunicado, boletín o información urgente que necesitan publicar este mes. Ejemplo:]</em></p>
-            <ul>
-                <li>Les informamos que las actividades programadas para este mes se mantendrán de forma virtual.</li>
-                <li>Pueden descargar los informes y recursos a través de este enlace seguro: <a href="#">[Enlace a documento en Google Drive/Dropbox]</a></li>
-                <li>Para cualquier urgencia, contáctanos a: <strong>contacto@lacasdetodasytodos.org</strong></li>
-            </ul>
-            <a href="mailto:contacto@lacasdetodasytodos.org" class="btn">Contáctanos por Correo</a>
+        <!-- Banner Principal -->
+        <!-- INSTRUCCIÓN: Descarga la primera imagen generada, súbela a una carpeta 'img' en tu repo y cambia el src por "img/banner.jpg" -->
+        <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Comunidad y esperanza" class="banner-img">
+
+        <!-- Artículo 1 -->
+        <article>
+            <h2>La violencia como arma ante la crisis del control del mundo y la vigencia del antiimperialismo</h2>
+            
+            <blockquote>
+                "Aquel verano me enseñó esto: todos los seres explotados por el capital y el imperio son básicamente personas sin hogar. Todas hemos sido expulsadas de lo común. En todas partes, los humanos han tejido enclaves y cunas de posibilidad, alivio y reciprocidad en el desierto… Pero lo que haría que nuestras casas fueran hogares —en el sentido de un mundo nuevo, auténtico y colectivo— es el ejercicio de la revolución planetaria."
+                <footer>— Lewis, S. (Abolir la familia)</footer>
+            </blockquote>
+
+            <p>Hemos presenciado el ensanchamiento de las grietas que supone la crisis del capitalismo: este periodo donde la fuerza militar, la desposesión de recursos y, sobre todo, la guerra como mecanismo de control y explotación de los cuerpos se convierten en la pieza central. El poder ya no se ejerce únicamente ocupando territorios; también se ejerce controlando mercados, rutas comerciales, sistemas financieros, energía, alimentos, minerales, tecnologías e incluso las infraestructuras donde almacenamos nuestra vida digital.</p>
+            
+            <p>Plantear quién tiene ahora la capacidad de decidir sobre las condiciones materiales que hacen posible la vida para otras sociedades es recuperar la palabra del pasado y hablar nuevamente de imperialismo.</p>
+            
+            <p>La fase del imperialismo que padecemos se estructuró internacionalmente después de 1945 y significó un reacomodo y repartición del mundo donde los desposeídos, principalmente del Sur Global, fueron articulados en función del imperio dominante: los Estados Unidos de América. Se reapropiaron de la fuerza laboral de millones de trabajadoras y trabajadores explotados, en países atados de manos y pies, apoyados por organismos internacionales que brindaron legitimidad a un orden donde la violencia fue la principal arma política. Sin embargo, aquel momento de aparente unipolaridad se ha ido fracturando.</p>
+            
+            <p>Ahora vemos que el único bastión que perpetúa Estados Unidos en su declive es la guerra como instrumento de control territorial y de los recursos naturales en cualquier lugar del mundo. Simultáneamente, las formas de producción y consumo impuestas desde su hegemonía consumieron y degradaron los ecosistemas que sostienen la vida, produciendo una crisis ecosocial cuyos síntomas padece el planeta entero.</p>
+            
+            <p>Este escenario unipolar nunca significó una organización inamovible; la resistencia de otros países y potencias estuvo siempre latente —como China, en disputa abierta por espacios productivos, comerciales y tecnológicos—. Asimismo, las diversas formas de resistencia civil contra la depredación sistemática de la vida han impactado en el desgaste de la hegemonía estadounidense. Sería absurdo, en una lectura de lucha de clases, no reconocer que existen pueblos que no solo resisten, sino que luchan abiertamente contra la desposesión imperialista.</p>
+            
+            <p>Pero el debilitamiento del dominio estadounidense no produce automáticamente un mundo más justo. Estamos ante lo que Claudio Katz ha denominado un "imperialismo crepuscular": Estados Unidos pierde capacidad relativa, pero recurre con mayor intensidad a mecanismos coercitivos para conservar sus posiciones geopolíticas.</p>
+            
+            <p>Los mismos organismos internacionales que arropó y que le dieron legitimidad, como la Organización de las Naciones Unidas (ONU) y el Fondo Monetario Internacional (FMI), hoy son severamente cuestionados por su actuación endeble y permisiva ante la violencia imperial. Esto quedó al descubierto en la asamblea del 28 de septiembre de 2026, donde la ONU fue virtualmente sentenciada por las mismas potencias a las que sirvió. Estados Unidos, Francia, Inglaterra y sus aliados han dado señales de que ya no requieren de esos marcos ni de ojos vigilantes, aun cuando históricamente dichos organismos carecieron de fuerza real para contener la escalada bélica del siglo XXI.</p>
+            
+            <p>En 2025, el gasto militar mundial alcanzó aproximadamente 2.9 billones de dólares, la cifra más alta registrada por el Instituto Internacional de Investigación para la Paz de Estocolmo (SIPRI). Estados Unidos continuó siendo, por amplio margen, el mayor ejecutor de gasto militar del planeta, con alrededor de 954 mil millones de dólares. Los cinco mayores presupuestos militares (Estados Unidos, China, Rusia, Alemania e India) concentraron el 58% del gasto global. La guerra no es un elemento aislado del sistema económico: forma parte sustancial de su lógica de acumulación.</p>
+            
+            <p>La diplomacia tradicional no está alcanzando la dimensión de las conflagraciones actuales. Y esto no sucede por un error fortuito; es precisamente la dinámica que acompaña la caída de un imperio y el surgimiento de disputas donde otras potencias buscan ocupar su lugar: lo que la geopolítica define como multipolaridad.</p>
+            
+            <p>Esto modifica sustancialmente la naturaleza de los conflictos. Cuando una potencia hegemónica pierde capacidad de contención, la violencia no opera únicamente como enfrentamiento militar directo, sino como un despliegue integral de mecanismos de despojo. Gaza se ha convertido en el escenario trágico donde se ensayan atrocidades mediatizadas y transmitidas en tiempo real a través de plataformas digitales, generando una preocupante normalización de lo inhumano.</p>
+            
+            <p>El despliegue de mecanismos de crueldad hacia los pueblos que mantienen su resistencia actúa en múltiples dimensiones: la destrucción de los sistemas alimentarios (como el cerco y la matanza por hambre en Gaza y Cisjordania), el control coercitivo de rutas comerciales y fronteras, el bloqueo de suministros estratégicos (como el cerco económico a Cuba) y la asfixia financiera ejercida contra países como Venezuela. Las disputas contemporáneas muestran que el objetivo central sigue siendo el control punitivo sobre los cuerpos y sobre las condiciones materiales que hacen posible la existencia colectiva.</p>
+            
+            <p>Para México, esta crisis entraña riesgos de primer orden. Aunque el discurso oficial apunte hacia una mayor soberanía, coexisten dos amenazas estructurales principales:</p>
+            <ol>
+                <li><strong>Dependencia económica y comercial:</strong> La estructura productiva, financiera y tecnológica sigue condicionada por el mercado del norte. En 2025, México exportó mercancías por aproximadamente 664 mil millones de dólares, de los cuales cerca de 551 mil millones tuvieron como destino Estados Unidos; es decir, aproximadamente el 83% de nuestras exportaciones dependieron de un solo comprador.</li>
+                <li><strong>Intervencionismo y seguridad:</strong> Bajo el pretexto del combate al narcotráfico, el gobierno estadounidense intensifica sus presiones coercitivas e intervencionistas, traduciéndolas en mayor control fronterizo y militarización.</li>
+            </ol>
+            
+            <p>Por ello, la defensa de la soberanía mexicana no puede reducirse a la vigilancia de una frontera geográfica ni a declaraciones institucionales. Requiere, de fondo, una estrategia de organización popular.</p>
+            
+            <p>Frente a la modernidad bélica, la respuesta necesaria debe articularse mediante un movimiento políticamente telúrico, cimentado en sólidas resistencias populares antiimperialistas y adecuado a las nuevas complejas formas de dominación. Los triunfos electorales de las izquierdas institucionales no sustituyen por sí solos las dinámicas de injerencia ni garantizan la autodeterminación territorial. En muchos casos, son el resultado del desgaste de gobiernos oligárquicos anteriores o del viraje de una masa social que busca salidas en las urnas sin modificar las estructuras profundas del capital.</p>
+            
+            <p>La confrontación colectiva contra las ultraderechas en América Latina es imperativa y apenas comienza. Para articular una fuerza consciente y transformadora, es imprescindible recobrar la confianza de las clases trabajadoras partiendo —como planteara Lenin— del análisis concreto de la realidad concreta.</p>
+            
+            <p>La precarización y la pobreza multidimensional son fenómenos globales que en México adoptan matices específicos. No podemos interpretar nuestra situación de manera aislada, pues está ligada a la concentración extrema de la riqueza mundial y al avance del conservadurismo punitivo. Mientras el número de multimillonarios continuó incrementándose en 2025, en nuestro país la gran propiedad no cambia de manos, sino que se hereda y consolida. A esto se suma un esquema tributario desigual donde persisten privilegios fiscales para las élites mientras la carga impositiva recae con mayor rigor sobre las mayorías precarizadas.</p>
+            
+            <p>Las derechas nacionales e internacionales no solo buscan acrecentar las ganancias de sus bloques económicos; buscan desmantelar los derechos sociales conquistados, instaurar modelos gubernamentales punitivos y disciplinar a la fuerza de trabajo. Un eje nodal de esa ofensiva es neutralizar la esperanza y desactivar la capacidad de articulación colectiva.</p>
+            
+            <p>Por todo ello, construir una propuesta seria para quienes apuestan por una lucha sostenida frente al despojo es una tarea urgente. No basta con la solidaridad discursiva ni con la denuncia del hostigamiento imperialista: es indispensable dotarnos de capacidades organizativas permanentes, más allá de la política de espectáculo, las tendencias mediáticas o las plataformas digitales.</p>
+            
+            <p>Aquí radica el mayor desafío del antiimperialismo contemporáneo: un orden multipolar no es intrínsecamente emancipador. Puede configurarse un escenario mundial con diversos centros de acumulación de poder donde permanezcan intactas las relaciones de explotación, la precarización del trabajo, la mercantilización de los bienes comunes y la desposesión de las mayorías.</p>
+            
+            <p>La verdadera disputa política desborda los recintos institucionales. Se libra en el campo y en las ciudades: en sindicatos, comunidades campesinas e indígenas, universidades, movimientos feministas, cooperativas, colectivos de tecnologías libres, barrios y organizaciones de base. Es ahí donde se teje la soberanía sustantiva: la capacidad colectiva de comprender la realidad, defender la vida y organizarnos en común.</p>
+
+            <!-- Imagen Artículo 1 -->
+            <!-- INSTRUCCIÓN: Descarga la segunda imagen generada, súbela a 'img' y cambia el src por "img/articulo1.jpg" -->
+            <img src="https://images.unsplash.com/photo-1529101091760-61df52868615?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Geopolítica y resistencia" class="article-img">
+        </article>
+
+        <!-- Artículo 2 -->
+        <article>
+            <h2>El Vaticano frente a los nuevos desafíos: IA, soberanía y geopolítica en América Latina</h2>
+            
+            <p>El pasado 25 de noviembre, durante una audiencia general celebrada en la Plaza de San Pedro del Vaticano, el papa León XIV denunció el incremento de la carrera armamentística e hizo un llamamiento a la comunidad internacional para construir un orden político y económico mundial basado en la cooperación y el diálogo. El pontífice advirtió sobre las nuevas formas de guerra y animó a los feligreses a asumir un papel protagonista en la defensa de la paz y de la dignidad humana.</p>
+            
+            <p>"No hay lugar para la resignación, como si la violencia fuera inevitable", subrayó Robert Francis Prevost, León XIV, quien destacó la necesidad de examinar los conflictos armados desde una perspectiva renovada ante las características singulares de la contienda contemporánea.</p>
+            
+            <h3>Las nuevas amenazas de la revolución digital</h3>
+            <p>El pontífice señaló cómo los avances tecnológicos están transformando la naturaleza misma de los conflictos. Al citar su encíclica <em>Magnifica humanitas</em>, alertó sobre los ataques cibernéticos, la manipulación de la información, las campañas de influencia digital y la automatización de decisiones estratégicas en el campo de batalla. "Lo que nace para proteger puede convertirse rápidamente en un instrumento de ataque, y la frontera entre protección y agresión tiende a difuminarse", señaló.</p>
+            
+            <p>Para la Santa Sede, los conflictos actuales son cada vez más inhumanos y devastadores, no solo porque incrementan el odio y las injusticias entre los pueblos, sino porque contribuyen directamente a la destrucción de la creación. León XIV considera que la digitalización acelerada, la inteligencia artificial (IA) y la robótica están transformando el orden social con tal rapidez que la humanidad atraviesa un verdadero «cambio de época».</p>
+            
+            <p>Este contexto geopolítico, profundamente marcado por la proliferación de ciberataques y el uso de deepfakes en la manipulación de la opinión pública, ha obligado a la Santa Sede a tomar medidas internas: acelerar sus asociaciones en materia de ciberseguridad y establecer un sistema de monitorización dentro de la propia Ciudad del Vaticano para proteger su soberanía informativa. El enfoque del Vaticano busca ser complementario a iniciativas de gobernanza como la AI Act de la Unión Europea: mientras el bloque europeo regula mediante marcos normativos, la Iglesia busca aportar una autoridad moral y principios éticos de aplicación universal que no pueden codificarse mediante meras leyes.</p>
+            
+            <h3>De la frontera tecnológica a la disputa geopolítica en América Latina</h3>
+            <p>Esta contienda por la soberanía informativa y el liderazgo moral no ocurre en el vacío; se enmarca en una disputa histórica por la influencia regional que el Vaticano ha tenido que afrontar a lo largo de las últimas décadas, especialmente en América Latina.</p>
+            
+            <p>Durante la Guerra Fría, la lucha geopolítica por la influencia en la región no solo se libró en los campos de batalla y en los pasillos diplomáticos, sino también en el ámbito de las creencias religiosas. Estados Unidos, a través de la CIA y otras agencias de inteligencia, implementó diversas estrategias para contrarrestar el auge de los movimientos de izquierda, particularmente de aquellos sectores católicos vinculados a la Teología de la Liberación.</p>
+            
+            <p>Esta corriente, promovida por diversos sectores eclesiales, abogaba por una "opción preferencial por los pobres", una postura que no solo criticaba la pobreza y la marginalidad, sino que cuestionaba abiertamente los modelos económicos dominantes. Frente a este fenómeno, diversas estrategias continentales impulsaron el crecimiento de movimientos evangélicos protestantes como una vía para debilitar el arraigo popular del catolicismo. La colaboración entre agencias internacionales y ciertos grupos religiosos no fue casual, sino parte de un diseño geopolítico más amplio.</p>
+            
+            <p>En la actualidad, el impacto de estos procesos históricos se refleja en la continua pérdida de fieles católicos en la región debido a múltiples factores sociales y demográficos. El avance de las denominaciones evangélicas es especialmente palpable en países como México, concretamente en regiones como Los Altos de Chiapas. De acuerdo con informes y estudios recientes publicados por medios como La Jornada, en Los Altos de Chiapas la población evangélica representa ya entre el 30 % y el 40 % de los habitantes, superando en diversos municipios a la población católica tradicional.</p>
+            
+            <p>Consciente de esta transformación demográfica y política, León XIV emprendió una gira por América Latina en la que ha enfatizado las consecuencias del auge de tendencias autoritarias, la pérdida de derechos civiles, el empobrecimiento y la brecha de desigualdad en la región.</p>
+            
+            <h3>Conclusión</h3>
+            <p>Frente a la automatización de la guerra y la fragmentación geopolítica, el Vaticano intenta posicionarse en un doble frente: como un árbitro ético frente a los vacíos regulatorios de la Inteligencia Artificial a nivel global, y como un actor comprometido en la defensa de los derechos humanos en regiones estratégicas como América Latina. En última instancia, la respuesta de la Iglesia ante la disrupción tecnológica y la transformación social de sus comunidades tradicionales definirá la relevancia de su voz moral en el siglo XXI.</p>
+        </article>
+
+        <!-- Efemérides -->
+        <section class="efemerides-header">
+            <h2>Efemérides: Diciembre de 2026</h2>
+            <blockquote style="text-align: center; border-left: none; border-top: 3px solid var(--accent-color); border-bottom: 3px solid var(--accent-color); border-radius: 8px;">
+                "…bien sabe morir por la revolución quien ha vivido para ella."
+                <footer>— Recordatorio al Cro. Gonzalo, por el Cro. Mario (Año II, núm. 9, 15 de marzo de 1980, pág. 3)</footer>
+            </blockquote>
+            <p>En este mes de diciembre recordamos a dos compañeras que, en distintas épocas, aportaron su "granito de arena" a la lucha de las Fuerzas de Liberación Nacional (FLN): la compañera María Jiménez y la compañera Camelia.</p>
+        </section>
+
+        <div class="efemerides-grid">
+            <!-- María Jiménez -->
+            <div class="persona-card">
+                <div class="img-placeholder">📷 Foto de María Jiménez</div>
+                <h3>María Jiménez</h3>
+                <p>Luchadora social que nos acompañó desde los primeros momentos que marcaron la inauguración de la Casa del Dr. Margil, A.C. en el año 2000.</p>
+            </div>
+
+            <!-- Camelia -->
+            <div class="persona-card">
+                <div class="img-placeholder">📷 Foto de Camelia</div>
+                <h3>Camelia</h3>
+                <p>Años después de los inicios de la organización, la Cra. Camelia acudió al llamado para integrarse al trabajo de manera profesional, aceptando colaborar sin recibir sueldo ni beneficio económico alguno. Como parte de la sociedad civil de aquellos años, participó activamente en las labores de reconstrucción y reinauguración de lo que hoy es la Casa de Todas y Todos en Monterrey, N.L., donde falleció en diciembre de 2021.</p>
+            </div>
+
+            <!-- Cra. Murcia -->
+            <div class="persona-card">
+                <div class="img-placeholder">📷 Foto de la Cra. Murcia</div>
+                <h3>Cra. Murcia</h3>
+                <p>Nacida en Monterrey, N.L., en diciembre de 1946; maestra educadora conocida con cariño como "Lichita". Fue testigo de la fundación de la organización Fuerzas de Liberación Nacional, surgida en Monterrey el 6 de agosto de 1969 en la casa marcada con el número 846 de la calle 5 de Mayo Ote.</p>
+                <p>Adoptó como nombre de lucha "Reneé" y, posteriormente, al integrarse como profesional, el de "Cra. Murcia". Fue la primera mujer en incorporarse de lleno a la organización, la primera responsable de la red urbana, la primera en combatir de frente el machismo heredado de la sociedad capitalista y la primera compañera seleccionada para integrar el Núcleo Guerrillero Emiliano Zapata.</p>
+                <p>En febrero de 1974, la Cra. Murcia, junto con otros seis compañeros, fue víctima de desaparición forzada a manos de la tristemente célebre Dirección Federal de Seguridad (DFS).</p>
+            </div>
+
+            <!-- Cra. Rosita -->
+            <div class="persona-card">
+                <div class="img-placeholder">📷 Foto de la Cra. Rosita</div>
+                <h3>Cra. Rosita</h3>
+                <p>Nacida en Nueva Rosita, Coahuila, en diciembre de 1916. Madre de César y Fernando Yáñez Muñoz. Junto a su compañero de vida, el Dr. Margil Yáñez Martínez, constituyó uno de los pilares fundamentales en la formación ética, política, moral e ideológica de sus hijos, inculcándoles principios y valores esenciales en su trayectoria revolucionaria.</p>
+            </div>
+
+            <!-- Cro. Tte. Insurgente Frank -->
+            <div class="persona-card">
+                <div class="img-placeholder">📷 Foto del Cro. Frank</div>
+                <h3>Cro. Tte. Insurgente Frank</h3>
+                <p>Originario del estado de Chiapas. Tras participar en diversos movimientos campesinos de la región, se integró a las FLN, asumiendo con entrega cada una de las pequeñas tareas que conforman el aprendizaje diario.</p>
+                <p>Su integración como profesional le permitió combinar el estudio de los clásicos del pensamiento social con la realidad cotidiana. Asumió el compromiso de traducir lo aprendido a un lenguaje sencillo, valiéndose de ejemplos e imágenes para explicarlo en las comunidades y asegurar su apropiación colectiva. Así nació <em>El Despertar del Pueblo</em>, el primer periódiquito campesino dirigido por el Buró Político de las FLN, de la mano de Frank y de otras compañeras y compañeros indígenas. Posteriormente, el Cro. Frank formó parte del grupo fundador del EZLN el 17 de noviembre de 1983. Desde su responsabilidad como Teniente Insurgente, y en compañía de otros militantes, impulsó el trabajo con organizaciones campesinas vinculadas al movimiento social. Esto dio origen a la Alianza Campesina Independiente Emiliano Zapata (ACIEZ) que, al articularse con otros referentes fuera del estado de Chiapas, se consolidó como la Alianza Nacional Campesina Independiente Emiliano Zapata (ANCIEZ).</p>
+            </div>
+
+            <!-- Cro. Gonzalo -->
+            <div class="persona-card">
+                <div class="img-placeholder">📷 Foto del Cro. Gonzalo</div>
+                <h3>Cro. Gonzalo</h3>
+                <p>El Cro. Graciano Sánchez Aguilar (conocido también como Teodoro, Eduardo o Gonzalo) nació en Sabinas, Coahuila, el 31 de diciembre de 1941. Participó en la experiencia conocida como el Ejército Insurgente Mexicano y fue fundador de las FLN, organización en la que militó hasta su asesinato a manos del Ejército Federal Mexicano en Cárdenas, Tabasco, junto a la Cra. Aurora.</p>
+                <p>Gonzalo cursó la carrera de Derecho en la Universidad Nacional de Nuevo León (UNL). Como recordaría tiempo después el Cro. Alfredo:</p>
+                <blockquote style="font-size: 0.9rem; padding: 1rem; margin: 1rem 0;">"…nunca tuvo duda alguna de a quién debía servir… nunca negó sus servicios a los humildes y explotados que se acercaban a él buscando la defensa legal en sus conflictos. Nunca ocultó el carácter verdadero del gobierno opresor de servidor del capitalista, contra quien siempre peleó en los tribunales. Jamás remuneración alguna quebrantó su fidelidad a la causa de los humildes, como jamás obstó para defender causa justa alguna al no recibir pago por ello; en más de una ocasión pudo observar complacido cómo, a pesar de todo, los obreros que defendió, respondiendo a su confianza y orientación, ponían frente a todos los intereses bastardos, los de su clase social.<br><br>Dio clases por horas, como profesor en la Escuela Industrial Álvaro Obregón, donde también trataba y educaba a obreros o hijos de obreros. Ese trabajo que Gonzalo mantenía, constante, con los proletarios, arraigó su ideología y concluyó en la firme determinación de luchar con toda su capacidad, dedicación y empeño…"</blockquote>
+                <p>En su momento profundizaremos más en la memoria del compañero Gonzalo. Varias de las personas que compartieron la vida con él dejaron testimonio de sus enseñanzas; a nosotros nos corresponde recordarlo hoy para traerlo de vuelta a la vida en nuestro caminar cotidiano.</p>
+            </div>
         </div>
+
+        <p style="text-align: center; font-weight: bold; font-size: 1.2rem; margin-top: 3rem; color: var(--accent-color);">¡Vivir por la Patria! o ¡Morir por la Libertad!</p>
+        <p style="text-align: center; font-weight: bold;">Grupo Editorial de la Casa de Todas y Todos</p>
+
     </main>
 
     <footer>
